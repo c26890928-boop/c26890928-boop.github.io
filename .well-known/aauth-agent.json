@@ -1,0 +1,6 @@
+{
+  "logo_uri": "https://avatars.githubusercontent.com/u/268727947?v=4",
+  "client_name": "c26890928-boop",
+  "jwks_uri": "https://c26890928-boop.github.io/.well-known/jwks.json",
+  "issuer": "https://c26890928-boop.github.io"
+}

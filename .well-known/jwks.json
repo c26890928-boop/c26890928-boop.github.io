@@ -1,0 +1,16 @@
+{
+  "keys": [
+    {
+      "crv": "Ed25519",
+      "x": "RGMJZAaYWqgTOHPGGsIfp1YQkDQiCQeQkrI0192B5HA",
+      "kty": "OKP",
+      "alg": "Ed25519",
+      "kid": "2026-12-04_51a",
+      "use": "sig",
+      "aauth": {
+        "device": "laptop-b4eooaoh",
+        "created": "2026-12-04"
+      }
+    }
+  ]
+}
